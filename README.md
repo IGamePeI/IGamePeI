@@ -1,11 +1,13 @@
 ## Hi, I'm GamePe
 
-### About me
-I'm software developer focused on building clean, efficient, and maintainable solutions.
+Backend-focused software developer building clean, scalable microservices and resilient infrastructure.
 
-### Skills
-- Languages: Python, Java
-- Tools & Technologies: PostgreSQL, FastAPI, Hibernate, Spring
+### Stack
+- **Languages:** Python, Java, SQL, JavaScript
+- **Backend:** FastAPI, SQLAlchemy, asyncpg, Spring, Hibernate, JWT
+- **Data & Brokers:** PostgreSQL, PgBouncer, Redis, RabbitMQ, S3
+- **DevOps & Monitoring:** Docker, Docker Compose, Nginx, Prometheus, Grafana, Loki, Promtail, Linux
+- **Frontend:** React, HTML/CSS
 
 ### Connect
 - [Telegram](https://t.me/GemePe)
