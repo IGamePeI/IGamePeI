@@ -4,10 +4,10 @@ Backend & robotics developer building clean, scalable microservices, resilient i
 
 ### Stack
 - **Languages:** Python, Java, SQL, JavaScript
-- **Backend:** FastAPI, SQLAlchemy, asyncpg, Spring, Hibernate, JWT
-- **Robotics & CV:** ROS 2 (Jazzy), OpenCV, YOLO, Custom Neural Networks
+- **Backend:** FastAPI, SQLAlchemy, Spring, Hibernate, JWT
+- **Robotics:** ROS 2 (Jazzy), OpenCV, YOLO, Custom Neural Networks
 - **Data & Brokers:** PostgreSQL, PgBouncer, Redis, RabbitMQ, S3
-- **DevOps & Monitoring:** Docker, Docker Compose, Nginx, Prometheus, Grafana, Loki, Promtail, Linux
+- **DevOps & Monitoring:** Docker Compose, Nginx, Prometheus, Grafana, Loki, Promtail, Kubernetes
 - **Frontend:** React, HTML/CSS
 
 ### Connect
